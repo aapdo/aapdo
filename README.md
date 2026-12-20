@@ -17,11 +17,16 @@ I design FPGA accelerators for computer vision. My research focuses on how edge 
 
 ## Selected publications
 
-**[Drift-Guided Adaptation for Edge Inference via Weight Generation and Reuse](https://mme.dongguk.edu/article/webz/detail/1538)**<br>
-DATE 2027 · Accepted · First author
-
-**[NoC-TM: Architecture and Mapping Co-Design for Programmable Tsetlin Machine Inference](https://mme.dongguk.edu/article/webz/detail/1538)**<br>
-DATE 2027 · Accepted · Co-author
+<table>
+<tr>
+  <td width="36%" align="center" valign="middle"><a href="https://aapdo.github.io/cv/assets/dga-fig1.png?v=8874a71cd435"><img src="https://aapdo.github.io/cv/assets/dga-fig1.png?v=8874a71cd435" width="100%" alt="The DGA controller selects base, update or reuse mode to supply weights to the detector."></a></td>
+  <td valign="middle"><strong><a href="https://mme.dongguk.edu/article/webz/detail/1538">Drift-Guided Adaptation for Edge Inference via Weight Generation and Reuse</a></strong><br>DATE 2027 · Accepted · First author</td>
+</tr>
+<tr>
+  <td width="36%" align="center" valign="middle"><a href="https://aapdo.github.io/cv/assets/noc-tm-fig1.png?v=eabce5fc3007"><img src="https://aapdo.github.io/cv/assets/noc-tm-fig1.png?v=eabce5fc3007" width="100%" alt="Model-specific circuits require resynthesis, while NoC-TM loads a different configuration on the same core."></a></td>
+  <td valign="middle"><strong><a href="https://mme.dongguk.edu/article/webz/detail/1538">NoC-TM: Architecture and Mapping Co-Design for Programmable Tsetlin Machine Inference</a></strong><br>DATE 2027 · Accepted · Co-author</td>
+</tr>
+</table>
 
 [All publications and submitted manuscripts](https://aapdo.github.io/cv/#publications)
 
