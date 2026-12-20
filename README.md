@@ -1,30 +1,31 @@
-<!--내용 부분-->
-<h3 align="center">✨ Tech Stack ✨</h3>
-<div align="center">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=C%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white"/>
-</div>
-<br>
+<!-- Generated from the academic CV. Manual edits will be replaced. -->
 
-<h3 align="center">📚 Studying 📚</h3>
-<div align="center">
+# Junyoung Im · 임준영
 
-  <img src="https://img.shields.io/badge/Verilog-000000?style=for-the-badge&logo=verilog&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Object%20Detection-FF6F61?style=for-the-badge&logo=OpenCV&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pose%20Estimation-9B59B6?style=for-the-badge&logo=OpenCV&logoColor=white"/>
-</div>
+Master’s student at [AI CPS Lab](https://dgucps.dongguk.edu/members/junyoung.html), Dongguk University · Seoul, South Korea
 
-<br>
+I design FPGA accelerators for computer vision. My research focuses on how edge devices can adapt to changing light and weather while moving less data and using less energy.
 
-<br>
+**[Website](https://aapdo.github.io/cv/)** · **[CV (PDF)](https://aapdo.github.io/cv/cv.pdf)** · [Email](mailto:junyoung.im@dgu.ac.kr) · [LinkedIn](https://www.linkedin.com/in/junyoungim/)
 
-<h3 align="center">📫 Contact 📫</h3>
-<div align="center">
-  <a href="mailto:jade04342@gmail.com">
-    <img src="https://img.shields.io/badge/jade04342@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>&nbsp
-  </a>
-</div>
+## Research interests
 
-<!-- GitHub Stats -->
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aapdo&layout=compact)
+- Adaptive inference on FPGAs
+- Distributed computer vision
+- CT segmentation
+- Digital twins for battery storage
+
+## Selected publications
+
+**[Drift-Guided Adaptation for Edge Inference via Weight Generation and Reuse](https://mme.dongguk.edu/article/webz/detail/1538)**<br>
+DATE 2027 · Accepted · First author
+
+**[NoC-TM: Architecture and Mapping Co-Design for Programmable Tsetlin Machine Inference](https://mme.dongguk.edu/article/webz/detail/1538)**<br>
+DATE 2027 · Accepted · Co-author
+
+[All publications and submitted manuscripts](https://aapdo.github.io/cv/#publications)
+
+## Technical skills
+
+- **Hardware** · Verilog, Vivado, FPGA prototyping, power and memory traffic measurement
+- **Software** · Python, PyTorch, PaddlePaddle, INT8 quantization, Git, C++, Docker
