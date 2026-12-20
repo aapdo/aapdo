@@ -32,12 +32,12 @@ I design FPGA accelerators for computer vision. My research focuses on how edge 
 
 ## Experience
 
-**GPU Cluster Administrator** · Sep 2023 – Present
+**GPU Cluster Administrator** · Dongguk University · Sep 2023 – Present
 
 - Built and now operate a Kubernetes-based system that assigns GPU servers to users.
 - Maintain hardware for 16 GPU servers (about 90 GPUs), 2 storage servers and 3 network switches.
 
-**Teaching Assistant**
+**Teaching Assistant** · Dongguk University
 
 - Operating Systems · Spring 2025, Spring 2026
 - Embedded Systems · Fall 2025, Fall 2026
