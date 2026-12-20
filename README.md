@@ -30,7 +30,19 @@ I design FPGA accelerators for computer vision. My research focuses on how edge 
 
 [All publications and submitted manuscripts](https://aapdo.github.io/cv/#publications)
 
+## Experience
+
+**GPU Cluster Administrator** · Sep 2023 – Present
+
+- Built and now operate a Kubernetes-based system that assigns GPU servers to users.
+- Maintain hardware for 16 GPU servers (about 90 GPUs), 2 storage servers and 3 network switches.
+
+**Teaching Assistant**
+
+- Operating Systems · Spring 2025, Spring 2026
+- Embedded Systems · Fall 2025, Fall 2026
+
 ## Technical skills
 
 - **Hardware** · Verilog, Vivado, FPGA prototyping, power and memory traffic measurement
-- **Software** · Python, PyTorch, PaddlePaddle, INT8 quantization, Git, C++, Docker
+- **Software** · Python, PyTorch, PaddlePaddle, INT8 quantization, Git, Kubernetes, C++, Docker
