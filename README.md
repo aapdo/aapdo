@@ -15,7 +15,7 @@ I design FPGA accelerators for computer vision. My research focuses on how edge 
 - CT segmentation
 - Digital twins for battery storage
 
-## Selected publications
+## Publications
 
 **DATE 2027** · Accepted
 
