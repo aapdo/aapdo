@@ -30,7 +30,7 @@ I design FPGA accelerators for computer vision. My research focuses on how edge 
 </tr>
 </table>
 
-[All publications and submitted manuscripts](https://aapdo.github.io/cv/#publications)
+[All publications and manuscripts under review](https://aapdo.github.io/cv/#publications)
 
 ## Experience
 
